@@ -1,6 +1,6 @@
 # 研究文献阅读库
 
-更新日期：2026-11-25
+更新日期：2026-11-26
 
 7个方向，共191条记录。必读20篇，推荐60篇，选读111篇。
 
@@ -71,6 +71,26 @@ Hufford, Matthew B.; Seetharam, Arun S.; Woodhouse, Margaret R.; et al. (2021). 
 书目核对：作者名单/顺序与正式登记不一致，按正式版更新（表中展示前三位）
 
 核对来源：https://api.crossref.org/works/10.1126/science.abg5289
+
+### R1271 · 必读 · 2025 · Leveraging a phased pangenome for haplotype design of hybrid potato
+
+Cheng, Lin; Wang, Nan; Bao, Zhigui; et al. (2025). Nature. 640(8058):408-417
+
+类型：研究论文。子方向：基因组预测与单倍型育种。版本：正式发表。
+
+原文：https://doi.org/10.1038/s41586-024-08476-9
+
+研究对象：马铃薯
+
+标签：分相泛基因组；有害变异；单倍型设计；二倍体杂交育种
+
+阅读提示：利用分相泛基因组追踪有害变异与单倍型组合，为构建二倍体自交系和设计杂交组合提供依据。重点是资源向单倍型育种设计的转化。
+
+阅读边界：设计收益依赖有害变异识别、连锁和育种群体。预测组合不等于田间已实现的遗传增益。
+
+书目核对：主类调整：A→D，按核心问题归类
+
+核对来源：https://api.crossref.org/works/10.1038/s41586-024-08476-9
 
 ### R1337 · 必读 · 2025 · The highly allo-autopolyploid modern sugarcane genome and very recent allopolyploidization in Saccharum
 
@@ -171,26 +191,6 @@ Alonge, Michael; Wang, Xingang; Benoit, Matthias; et al. (2020). Cell. 182(1):14
 书目核对：题名与DOI匹配；书目信息已核对
 
 核对来源：https://api.crossref.org/works/10.1016/j.cell.2020.05.021
-
-### R0783 · 推荐 · 2021 · Two gap-free reference genomes and a global view of the centromere architecture in rice
-
-Song, Jia-Ming; Xie, Wen-Zhao; Wang, Shuo; et al. (2021). Molecular Plant. 14(10):1757-1767
-
-类型：研究论文。子方向：参考基因组与单倍型组装。版本：正式发表。
-
-原文：https://doi.org/10.1016/j.molp.2021.06.018
-
-研究对象：水稻（珍汕97、明恢63）
-
-标签：无缺口组装；着丝粒；CentO；抗病基因SV
-
-阅读提示：构建两个籼稻无缺口参考，分析着丝粒卫星、区域内活跃基因和抗病基因结构差异，连接完整组装与功能结构研究。
-
-阅读边界：无缺口组装与每条染色体双端端粒确认并非同一指标。需检查重复区域证据及注释一致性。
-
-书目核对：题名与DOI匹配；书目信息已核对
-
-核对来源：https://api.crossref.org/works/10.1016/j.molp.2021.06.018
 
 ### R0948 · 推荐 · 2022 · A super pan-genomic landscape of rice
 
@@ -352,26 +352,6 @@ Sun, Hequan; Tusso, Sergio; Dent, Craig I.; et al. (2025). Nature. 642(8067):389
 
 核对来源：https://api.crossref.org/works/10.1038/s41586-025-08843-0
 
-### R0458 · 选读 · 2018 · The Challenge of Analyzing the Sugarcane Genome
-
-Thirugnanasambandam, Prathima P.; Hoang, Nam V.; Henry, Robert J. (2018). Frontiers in Plant Science. 9:616
-
-类型：综述。子方向：参考基因组与单倍型组装。版本：正式发表。
-
-原文：https://doi.org/10.3389/fpls.2018.00616
-
-研究对象：甘蔗
-
-标签：复杂多倍体；参考组装；长读长；基因组资源
-
-阅读提示：梳理早期甘蔗测序和多倍体解析困难，适合回顾甘蔗由基因空间参考走向完整多倍体参考的技术背景。
-
-阅读边界：这是2018年的阶段性综述，其中资源缺口和技术判断应按当时背景阅读。
-
-书目核对：题名大小写、排版或OCR空格已规范；文献类型单列为综述
-
-核对来源：https://api.crossref.org/works/10.3389/fpls.2018.00616
-
 ### R0635 · 选读 · 2020 · Genome biology of the paleotetraploid perennial biomass crop Miscanthus
 
 Mitros, Therese; Session, Adam M.; James, Brandon T.; et al. (2020). Nature Communications. 11(1):5442
@@ -391,26 +371,6 @@ Mitros, Therese; Session, Adam M.; James, Brandon T.; et al. (2020). Nature Comm
 书目核对：作者名单/顺序与正式登记不一致，按正式版更新（表中展示前三位）
 
 核对来源：https://api.crossref.org/works/10.1038/s41467-020-18923-6
-
-### R0653 · 选读 · 2020 · Structural variation in the sequencing era
-
-Ho, Steve S.; Urban, Alexander E.; Mills, Ryan E. (2020). Nature Reviews Genetics. 21(3):171-189
-
-类型：综述。子方向：结构变异与基因组分型。版本：正式发表。
-
-原文：https://doi.org/10.1038/s41576-019-0180-9
-
-研究对象：方法通用（以人类数据为主）
-
-标签：SV检测；长读长；多平台；检测偏倚；评估
-
-阅读提示：综述不同测序平台和算法对SV类型、大小及复杂区域的检出差异，适合设计多技术验证与统一基准。
-
-阅读边界：各技术偏倚不同，不能以单一工具检出量评价准确性。植物多倍体需另设验证数据。
-
-书目核对：在线2019、卷期2020，引用按卷期年；文献类型单列为综述
-
-核对来源：https://api.crossref.org/works/10.1038/s41576-019-0180-9
 
 ### R0779 · 选读 · 2021 · Pangenomics enables genotyping of known structural variants in 5202 diverse genomes
 
@@ -451,6 +411,26 @@ Nurk, Sergey; Koren, Sergey; Rhie, Arang; et al. (2022). Science. 376(6588):44-5
 书目核对：作者名单/顺序与正式登记不一致，按正式版更新（表中展示前三位）
 
 核对来源：https://api.crossref.org/works/10.1126/science.abj6987
+
+### R1049 · 选读 · 2023 · De novo genome assembly and analyses of 12 founder inbred lines provide insights into maize heterosis
+
+Wang, Baobao; Hou, Mei; Shi, Junpeng; et al. (2023). Nature Genetics. 55(2):312-323
+
+类型：研究论文。子方向：杂种优势的遗传基础。版本：正式发表。
+
+原文：https://doi.org/10.1038/s41588-022-01283-w
+
+研究对象：玉米
+
+标签：结构变异；杂种优势；遗传互补；超显性；双列杂交
+
+阅读提示：利用12个骨干自交系组装与91个杂交组合，将亲本结构差异、表达关联和杂种优势相连接。主问题是杂种优势的遗传基础，组装是研究支撑。
+
+阅读边界：亲本SV数量与优势的相关性不能说明每个SV都有贡献。具体位点的超显性解释需排查连锁与遗传背景。
+
+书目核对：主类调整：A→C，按核心问题归类
+
+核对来源：https://api.crossref.org/works/10.1038/s41588-022-01283-w
 
 ### R1055 · 选读 · 2023 · A complete telomere-to-telomere assembly of the maize genome
 
@@ -512,48 +492,6 @@ Huang, Gai; Bao, Zhigui; Feng, Li; et al. (2024). Nature Genetics. 56(9):1953-19
 
 核对来源：https://api.crossref.org/works/10.1038/s41588-024-01877-6
 
-### R1183 · 选读 · 2024 · Variant calling in polyploids for population and quantitative genetics
-
-Phillips, Alyssa R. (2024). Applications in Plant Sciences. 12(4):e11607
-
-类型：综述。子方向：结构变异与基因组分型。版本：正式发表。
-
-原文：https://doi.org/10.1002/aps3.11607
-
-研究对象：方法通用（多倍体）
-
-标签：变异检测；等位剂量；同源拷贝；基因型不确定性
-
-阅读提示：归纳多倍体全基因组分型中的比对、变异识别和剂量估计困难，可作为制定多倍体分型质控方案的检查框架。
-
-阅读边界：属于方法讨论与综述，不应作为单一新算法性能验证论文。流程应按材料倍性与覆盖度调整。
-
-书目核对：文献类型单列为综述
-
-核对来源：https://api.crossref.org/works/10.1002/aps3.11607
-
-### R1186 · 选读 · 2024 · Tagging large CNV blocks in wheat boosts digitalization of germplasm resources by ultra-low-coverage sequencing
-
-Niu, Jianxia; Wang, Wenxi; Wang, Zihao; et al. (2024). Genome Biology. 25(1):171
-
-类型：研究论文。子方向：结构变异与基因组分型。版本：正式发表。
-
-原文：https://doi.org/10.1186/s13059-024-03315-6
-
-研究对象：小麦
-
-标签：超低覆盖；CNV区块；种质数字化；分型
-
-阅读提示：通过标记较大CNV区块支持小麦超低覆盖测序下的种质鉴定与资源管理，可参考其用稳定结构单元降低检测成本的思路。
-
-阅读边界：原表缺摘要，已补充注册摘要。低成本区块识别不代表可靠检测小尺度SV或准确估计全部等位剂量，并需联读更正。
-
-书目核对：题名大小写、排版或OCR空格已规范；作者名单/顺序与正式登记不一致，按正式版更新（表中展示前三位）；检出关联更正；链接单列，不据此判断其影响程度；原表缺摘要；注释补用Crossref注册摘要
-
-关联更正：https://doi.org/10.1186/s13059-024-03442-0
-
-核对来源：https://api.crossref.org/works/10.1186/s13059-024-03315-6；https://doi.org/10.1186/s13059-024-03442-0
-
 ### R1189 · 选读 · 2024 · A k-mer-based pangenome approach for cataloging seed-storage-protein genes in wheat to facilitate genotype-to-phenotype prediction and improvement of end-use quality
 
 Zhang, Zhaoheng; Liu, Dan; Li, Binyong; et al. (2024). Molecular Plant. 17(7):1038-1053
@@ -573,6 +511,26 @@ Zhang, Zhaoheng; Liu, Dan; Li, Binyong; et al. (2024). Molecular Plant. 17(7):10
 书目核对：题名与DOI匹配；书目信息已核对
 
 核对来源：https://api.crossref.org/works/10.1016/j.molp.2024.05.006
+
+### R1263 · 选读 · 2025 · Multispecies pangenomes reveal a pervasive influence of population size on structural variation
+
+Edwards, Scott V.; Fang, Bohao; Khost, Danielle; et al. (2025). Science. 390(6778):eadw1931
+
+类型：研究论文。子方向：选择、适应与遗传负荷。版本：正式发表。
+
+原文：https://doi.org/10.1126/science.adw1931
+
+研究对象：灌丛鸦属（Aphelocoma）
+
+标签：有效群体大小；结构变异；选择效率；CNV；泛基因组
+
+阅读提示：比较有效群体大小显著不同的近缘鸟类，利用长读长与泛基因组分析SV的选择动态，检验群体大小如何影响基因组复杂性。
+
+阅读边界：不是植物直接研究。迁移时需考虑繁殖系统、人口史与变异检测能力的差异。
+
+书目核对：期刊/出处名称规范为正式登记名称；主类调整：A→D，按核心问题归类
+
+核对来源：https://api.crossref.org/works/10.1126/science.adw1931
 
 ### R1303 · 选读 · 2025 · Pangenome graphs and their applications in biodiversity genomics
 
@@ -596,7 +554,7 @@ Secomandi, Simona; Gallo, Guido Roberto; Rossi, Riccardo; et al. (2025). Nature 
 
 ## 比较基因组与分子进化
 
-跨物种比较、演化约束、转座元件、着丝粒与基因家族分化。
+基因组结构变异、跨物种比较、演化约束、转座元件、着丝粒与基因家族分化。
 
 ### R0962 · 必读 · 2022 · Genomic insights into the recent chromosome reduction of autopolyploid sugarcane Saccharum spontaneum
 
@@ -638,6 +596,26 @@ Naish, Matthew; Alonge, Michael; Wlodzimierz, Piotr; et al. (2021). Science. 374
 
 核对来源：https://api.crossref.org/works/10.1126/science.abi7489
 
+### R0783 · 推荐 · 2021 · Two gap-free reference genomes and a global view of the centromere architecture in rice
+
+Song, Jia-Ming; Xie, Wen-Zhao; Wang, Shuo; et al. (2021). Molecular Plant. 14(10):1757-1767
+
+类型：研究论文。子方向：参考基因组与单倍型组装。版本：正式发表。
+
+原文：https://doi.org/10.1016/j.molp.2021.06.018
+
+研究对象：水稻（珍汕97、明恢63）
+
+标签：无缺口组装；着丝粒；CentO；抗病基因SV
+
+阅读提示：构建两个籼稻无缺口参考，分析着丝粒卫星、区域内活跃基因和抗病基因结构差异，连接完整组装与功能结构研究。
+
+阅读边界：无缺口组装与每条染色体双端端粒确认并非同一指标。需检查重复区域证据及注释一致性。
+
+书目核对：题名与DOI匹配；书目信息已核对
+
+核对来源：https://api.crossref.org/works/10.1016/j.molp.2021.06.018
+
 ### R0788 · 推荐 · 2021 · The genomic ecosystem of transposable elements in maize
 
 Stitzer, Michelle C.; Anderson, Sarah N.; Springer, Nathan M.; et al. (2021). PLOS Genetics. 17(10):e1009768
@@ -657,6 +635,26 @@ Stitzer, Michelle C.; Anderson, Sarah N.; Springer, Nathan M.; et al. (2021). PL
 书目核对：题名与DOI匹配；书目信息已核对
 
 核对来源：https://api.crossref.org/works/10.1371/journal.pgen.1009768
+
+### R0812 · 推荐 · 2021 · Natural Variation in Crops: Realized Understanding, Continuing Promise
+
+Liang, Yameng; Liu, Hai-Jun; Yan, Jianbing; et al. (2021). Annual Review of Plant Biology. 72(1):357-385
+
+类型：综述。子方向：性状定位与遗传群体。版本：正式发表。
+
+原文：https://doi.org/10.1146/annurev-arplant-080720-090632
+
+研究对象：作物
+
+标签：自然等位变异；因果定位；驯化；育种；可持续农业
+
+阅读提示：综合讨论自然变异的识别、演化和育种利用，适合建立“变异发现—机制—改良”的整体阅读框架。
+
+阅读边界：应回溯所引用的原始研究判断不同物种、材料和环境下的证据。
+
+书目核对：文献类型单列为综述
+
+核对来源：https://api.crossref.org/works/10.1146/annurev-arplant-080720-090632
 
 ### R0956 · 推荐 · 2022 · Genome evolution and diversity of wild and cultivated potatoes
 
@@ -757,6 +755,46 @@ Gent, Jonathan I.; Wang, Na; Dawe, R. Kelly (2017). Genome Biology. 18(1):121
 书目核对：题名与DOI匹配；书目信息已核对
 
 核对来源：https://api.crossref.org/works/10.1186/s13059-017-1249-4
+
+### R0583 · 选读 · 2019 · Parallels between natural selection in the cold‐adapted crop‐wild relative Tripsacum dactyloides and artificial selection in temperate adapted maize
+
+Yan, Lang; Kenchanmane Raju, Sunil K.; Lai, Xianjun; et al. (2019). The Plant Journal. 99(5):965-977
+
+类型：研究论文。子方向：选择、适应与遗传负荷。版本：正式发表。
+
+原文：https://doi.org/10.1111/tpj.14376
+
+研究对象：摩擦禾（Tripsacum dactyloides）与玉米
+
+标签：耐寒；温带适应；自然选择；人工选择；平行进化
+
+阅读提示：比较耐寒近缘禾草与温带玉米的选择候选，检验自然适应和人工改良是否反复作用于相同基因。
+
+阅读边界：跨物种表达与序列质量会影响选择候选。基因集重叠需要适当背景和多重检验。
+
+书目核对：题名大小写、排版或OCR空格已规范；期刊/出处名称规范为正式登记名称
+
+核对来源：https://api.crossref.org/works/10.1111/tpj.14376
+
+### R0653 · 选读 · 2020 · Structural variation in the sequencing era
+
+Ho, Steve S.; Urban, Alexander E.; Mills, Ryan E. (2020). Nature Reviews Genetics. 21(3):171-189
+
+类型：综述。子方向：结构变异与基因组分型。版本：正式发表。
+
+原文：https://doi.org/10.1038/s41576-019-0180-9
+
+研究对象：方法通用（以人类数据为主）
+
+标签：SV检测；长读长；多平台；检测偏倚；评估
+
+阅读提示：综述不同测序平台和算法对SV类型、大小及复杂区域的检出差异，适合设计多技术验证与统一基准。
+
+阅读边界：各技术偏倚不同，不能以单一工具检出量评价准确性。植物多倍体需另设验证数据。
+
+书目核对：在线2019、卷期2020，引用按卷期年；文献类型单列为综述
+
+核对来源：https://api.crossref.org/works/10.1038/s41576-019-0180-9
 
 ### R0658 · 选读 · 2020 · The impact of transposable elements on tomato diversity
 
@@ -1020,7 +1058,47 @@ Meyer, Cullan A.; Nelms, Brad; Schmitz, Robert J. (2025). Proceedings of the Nat
 
 ## 多倍体
 
-全基因组复制、亚基因组、二倍化、配对遗传、等位剂量与倍性操纵。
+多倍体基因组分析、变异分型、亚基因组、配对遗传、等位剂量与倍性操纵。
+
+### R1365 · 必读 · 2026 · Genetic architecture of sugarcane traits in a polyploid genomics framework
+
+Wang, Jungang; Li, Xiaofeng; Wang, Yibin; et al. (2026). Nature. 654(8120):994-1003
+
+类型：研究论文。子方向：性状定位与遗传群体。版本：正式发表。
+
+原文：https://doi.org/10.1038/s41586-026-10576-7
+
+研究对象：现代甘蔗及野生亲缘材料
+
+标签：全分相；多倍体GWAS；蔗糖运输；SUT2；薄壁细胞；分蘖
+
+阅读提示：将甘蔗全分相参考与适配多倍体的关联分析结合，解析生物量和糖分相关遗传结构，并验证蔗糖运输相关候选。
+
+阅读边界：需区分染色体拷贝、等位剂量和群体祖先效应。参考组装本身不替代剂量分型验证。
+
+书目核对：题名与DOI匹配；书目信息已核对
+
+核对来源：https://api.crossref.org/works/10.1038/s41586-026-10576-7
+
+### R0865 · 推荐 · 2022 · A short review on sugarcane: its domestication, molecular manipulations and future perspectives
+
+Dinesh Babu, Kandhalu Sagadevan; Janakiraman, Vardhana; Palaniswamy, Harunipriya; et al. (2022). Genetic Resources and Crop Evolution. 69(8):2623-2643
+
+类型：综述。子方向：群体历史、基因流与驯化。版本：正式发表。
+
+原文：https://doi.org/10.1007/s10722-022-01430-6
+
+研究对象：甘蔗
+
+标签：驯化；无性繁殖；分子育种；遗传转化；胁迫
+
+阅读提示：简述甘蔗由野生草本到糖和能源作物的演化及分子改良途径，适合作为背景材料而非具体技术SOP。
+
+阅读边界：覆盖面广而机制深度有限。需要回溯原始研究核实育种效果和历史断言。
+
+书目核对：文献类型单列为综述
+
+核对来源：https://api.crossref.org/works/10.1007/s10722-022-01430-6
 
 ### R0939 · 推荐 · 2022 · Genome architecture and tetrasomic inheritance of autotetraploid potato
 
@@ -1144,6 +1222,26 @@ Zhu, Sihui; Tang, Haibao; Jones, Tyler; et al. (2026). Nature. 657(8131):436-442
 
 核对来源：https://api.crossref.org/works/10.1038/s41586-026-10863-3
 
+### R0027 · 选读 · 2001 · QTL Analysis in a Complex Autopolyploid: Genetic Control of Sugar Content in Sugarcane
+
+Ming, Ray; Liu, Sin-Chieh; Moore, Paul H.; et al. (2001). Genome Research. 11(12):2075-2084
+
+类型：研究论文。子方向：性状定位与遗传群体。版本：正式发表。
+
+原文：https://doi.org/10.1101/gr.198801
+
+研究对象：甘蔗种间杂交群体
+
+标签：单剂量标记；糖分；QTL；多倍体；等位效应
+
+阅读提示：利用simplex标记在复杂多倍体甘蔗中定位糖分QTL，是理解早期多倍体性状遗传框架和剂量信息缺口的基础材料。
+
+阅读边界：simplex标记只覆盖可识别的分离子集，不能完整表示多等位剂量及上位性。
+
+书目核对：题名大小写、排版或OCR空格已规范
+
+核对来源：https://api.crossref.org/works/10.1101/gr.198801
+
 ### R0114 · 选读 · 2011 · Differentiation of the maize subgenomes by genome dominance and both ancient and ongoing gene loss
 
 Schnable, James C.; Springer, Nathan M.; Freeling, Michael (2011). Proceedings of the National Academy of Sciences. 108(10):4069-4074
@@ -1204,25 +1302,25 @@ Van de Peer, Yves; Mizrachi, Eshchar; Marchal, Kathleen (2017). Nature Reviews G
 
 核对来源：https://api.crossref.org/works/10.1038/nrg.2017.26
 
-### R0407 · 选读 · 2017 · Single nucleus sequencing reveals spermatid chromosome fragmentation as a possible cause of maize haploid induction
+### R0458 · 选读 · 2018 · The Challenge of Analyzing the Sugarcane Genome
 
-Li, Xiang; Meng, Dexuan; Chen, Shaojiang; et al. (2017). Nature Communications. 8(1):991
+Thirugnanasambandam, Prathima P.; Hoang, Nam V.; Henry, Robert J. (2018). Frontiers in Plant Science. 9:616
 
-类型：研究论文。子方向：单倍体诱导与基因组消除。版本：正式发表。
+类型：综述。子方向：参考基因组与单倍型组装。版本：正式发表。
 
-原文：https://doi.org/10.1038/s41467-017-00969-8
+原文：https://doi.org/10.3389/fpls.2018.00616
 
-研究对象：玉米（单倍体诱导系）
+研究对象：甘蔗
 
-标签：精核；营养核；染色体碎裂；非整倍体；基因组消除
+标签：复杂多倍体；参考组装；长读长；基因组资源
 
-阅读提示：利用花粉核、小孢子及胚乳、胚测序，提出减数分裂后染色体碎裂与母本单倍体诱导的联系，也可参考其核分离设计。
+阅读提示：梳理早期甘蔗测序和多倍体解析困难，适合回顾甘蔗由基因空间参考走向完整多倍体参考的技术背景。
 
-阅读边界：标题明确为possible cause。不能把所有花粉核异常直接视为诱导成功或唯一机制。
+阅读边界：这是2018年的阶段性综述，其中资源缺口和技术判断应按当时背景阅读。
 
-书目核对：题名与DOI匹配；书目信息已核对
+书目核对：题名大小写、排版或OCR空格已规范；文献类型单列为综述
 
-核对来源：https://api.crossref.org/works/10.1038/s41467-017-00969-8
+核对来源：https://api.crossref.org/works/10.3389/fpls.2018.00616
 
 ### R0601 · 选读 · 2020 · Unraveling the Hexaploid Sweetpotato Inheritance Using Ultra-Dense Multilocus Mapping
 
@@ -1284,26 +1382,6 @@ Wang, Kai; Zhang, Hui; Khurshid, Haris; et al. (2023). The Crop Journal. 11(1):1
 
 核对来源：https://api.crossref.org/works/10.1016/j.cj.2022.08.004
 
-### R1149 · 选读 · 2024 · Chromatin Accessibility and Gene Expression Vary Between a New and Evolved Autopolyploid of Arabidopsis arenosa
-
-Srikant, Thanvi; Gonzalo, Adrián; Bomblies, Kirsten (2024). Molecular Biology and Evolution. 41(10):msae213
-
-类型：研究论文。子方向：多倍化、亚基因组与二倍化。版本：正式发表。
-
-原文：https://doi.org/10.1093/molbev/msae213
-
-研究对象：Arabidopsis arenosa
-
-标签：全基因组复制；染色质可及性；表达；TE；多倍体稳定
-
-阅读提示：比较二倍体、新生与演化四倍体，发现初期表达扰动和可及性变化的长期保持程度不同，适合区分即时效应与长期适应。
-
-阅读边界：可及性与邻近表达并非一一对应。新生多倍体结果不宜直接代表自然稳定多倍体。
-
-书目核对：题名与DOI匹配；书目信息已核对
-
-核对来源：https://api.crossref.org/works/10.1093/molbev/msae213
-
 ### R1151 · 选读 · 2024 · In vivo induction of sugarcane (Saccharum spp.) haploids by genome editing
 
 Guo, Yuqiang; Sun, Shengren; Chen, Shaojiang; et al. (2024). Plant Physiology. 196(2):731-734
@@ -1323,6 +1401,26 @@ Guo, Yuqiang; Sun, Shengren; Chen, Shaojiang; et al. (2024). Plant Physiology. 1
 书目核对：题名与DOI匹配；书目信息已核对
 
 核对来源：https://api.crossref.org/works/10.1093/plphys/kiae418
+
+### R1183 · 选读 · 2024 · Variant calling in polyploids for population and quantitative genetics
+
+Phillips, Alyssa R. (2024). Applications in Plant Sciences. 12(4):e11607
+
+类型：综述。子方向：结构变异与基因组分型。版本：正式发表。
+
+原文：https://doi.org/10.1002/aps3.11607
+
+研究对象：方法通用（多倍体）
+
+标签：变异检测；等位剂量；同源拷贝；基因型不确定性
+
+阅读提示：归纳多倍体全基因组分型中的比对、变异识别和剂量估计困难，可作为制定多倍体分型质控方案的检查框架。
+
+阅读边界：属于方法讨论与综述，不应作为单一新算法性能验证论文。流程应按材料倍性与覆盖度调整。
+
+书目核对：文献类型单列为综述
+
+核对来源：https://api.crossref.org/works/10.1002/aps3.11607
 
 ### R1304 · 选读 · 2025 · Homoploid hybridization adds clarity to the origins of octoploid strawberries
 
@@ -1428,26 +1526,6 @@ Wu, Yaoyao; Li, Dawei; Hu, Yong; et al. (2023). Cell. 186(11):2313-2328.e15
 
 核对来源：https://api.crossref.org/works/10.1016/j.cell.2023.04.008
 
-### R1271 · 必读 · 2025 · Leveraging a phased pangenome for haplotype design of hybrid potato
-
-Cheng, Lin; Wang, Nan; Bao, Zhigui; et al. (2025). Nature. 640(8058):408-417
-
-类型：研究论文。子方向：基因组预测与单倍型育种。版本：正式发表。
-
-原文：https://doi.org/10.1038/s41586-024-08476-9
-
-研究对象：马铃薯
-
-标签：分相泛基因组；有害变异；单倍型设计；二倍体杂交育种
-
-阅读提示：利用分相泛基因组追踪有害变异与单倍型组合，为构建二倍体自交系和设计杂交组合提供依据。重点是资源向单倍型育种设计的转化。
-
-阅读边界：设计收益依赖有害变异识别、连锁和育种群体。预测组合不等于田间已实现的遗传增益。
-
-书目核对：主类调整：A→D，按核心问题归类
-
-核对来源：https://api.crossref.org/works/10.1038/s41586-024-08476-9
-
 ### R1273 · 必读 · 2025 · The genomic footprints of wild Saccharum species trace domestication, diversification, and modern breeding of sugarcane
 
 Garsmeur, Olivier; Rio, Simon; Pompidor, Nicolas; et al. (2025). Cell. 188(25):7252-7266.e15
@@ -1467,26 +1545,6 @@ Garsmeur, Olivier; Rio, Simon; Pompidor, Nicolas; et al. (2025). Cell. 188(25):7
 书目核对：题名与DOI匹配；书目信息已核对
 
 核对来源：https://api.crossref.org/works/10.1016/j.cell.2025.09.017
-
-### R1365 · 必读 · 2026 · Genetic architecture of sugarcane traits in a polyploid genomics framework
-
-Wang, Jungang; Li, Xiaofeng; Wang, Yibin; et al. (2026). Nature. 654(8120):994-1003
-
-类型：研究论文。子方向：性状定位与遗传群体。版本：正式发表。
-
-原文：https://doi.org/10.1038/s41586-026-10576-7
-
-研究对象：现代甘蔗及野生亲缘材料
-
-标签：全分相；多倍体GWAS；蔗糖运输；SUT2；薄壁细胞；分蘖
-
-阅读提示：将甘蔗全分相参考与适配多倍体的关联分析结合，解析生物量和糖分相关遗传结构，并验证蔗糖运输相关候选。
-
-阅读边界：需区分染色体拷贝、等位剂量和群体祖先效应。参考组装本身不替代剂量分型验证。
-
-书目核对：题名与DOI匹配；书目信息已核对
-
-核对来源：https://api.crossref.org/works/10.1038/s41586-026-10576-7
 
 ### R0080 · 推荐 · 2009 · Genetic Properties of the Maize Nested Association Mapping Population
 
@@ -1628,26 +1686,6 @@ Huang, Yumin; Huang, Wei; Meng, Zhuang; et al. (2021). Genome Biology. 22(1):237
 
 核对来源：https://api.crossref.org/works/10.1186/s13059-021-02448-2
 
-### R0812 · 推荐 · 2021 · Natural Variation in Crops: Realized Understanding, Continuing Promise
-
-Liang, Yameng; Liu, Hai-Jun; Yan, Jianbing; et al. (2021). Annual Review of Plant Biology. 72(1):357-385
-
-类型：综述。子方向：性状定位与遗传群体。版本：正式发表。
-
-原文：https://doi.org/10.1146/annurev-arplant-080720-090632
-
-研究对象：作物
-
-标签：自然等位变异；因果定位；驯化；育种；可持续农业
-
-阅读提示：综合讨论自然变异的识别、演化和育种利用，适合建立“变异发现—机制—改良”的整体阅读框架。
-
-阅读边界：应回溯所引用的原始研究判断不同物种、材料和环境下的证据。
-
-书目核对：文献类型单列为综述
-
-核对来源：https://api.crossref.org/works/10.1146/annurev-arplant-080720-090632
-
 ### R0846 · 推荐 · 2021 · Comparative evolutionary genetics of deleterious load in sorghum and maize
 
 Lozano, Roberto; Gazave, Elodie; dos Santos, Jhonathan P. R.; et al. (2021). Nature Plants. 7(1):17-24
@@ -1668,26 +1706,6 @@ Lozano, Roberto; Gazave, Elodie; dos Santos, Jhonathan P. R.; et al. (2021). Nat
 
 核对来源：https://api.crossref.org/works/10.1038/s41477-020-00834-5；https://europepmc.org/article/MED/33452486
 
-### R0865 · 推荐 · 2022 · A short review on sugarcane: its domestication, molecular manipulations and future perspectives
-
-Dinesh Babu, Kandhalu Sagadevan; Janakiraman, Vardhana; Palaniswamy, Harunipriya; et al. (2022). Genetic Resources and Crop Evolution. 69(8):2623-2643
-
-类型：综述。子方向：群体历史、基因流与驯化。版本：正式发表。
-
-原文：https://doi.org/10.1007/s10722-022-01430-6
-
-研究对象：甘蔗
-
-标签：驯化；无性繁殖；分子育种；遗传转化；胁迫
-
-阅读提示：简述甘蔗由野生草本到糖和能源作物的演化及分子改良途径，适合作为背景材料而非具体技术SOP。
-
-阅读边界：覆盖面广而机制深度有限。需要回溯原始研究核实育种效果和历史断言。
-
-书目核对：文献类型单列为综述
-
-核对来源：https://api.crossref.org/works/10.1007/s10722-022-01430-6
-
 ### R0868 · 推荐 · 2022 · Genome sequencing reveals evidence of adaptive variation in the genus Zea
 
 Chen, Lu; Luo, Jingyun; Jin, Minliang; et al. (2022). Nature Genetics. 54(11):1736-1745
@@ -1707,6 +1725,26 @@ Chen, Lu; Luo, Jingyun; Jin, Minliang; et al. (2022). Nature Genetics. 54(11):17
 书目核对：主类调整：A→D，按核心问题归类
 
 核对来源：https://api.crossref.org/works/10.1038/s41588-022-01184-y
+
+### R0869 · 推荐 · 2022 · Convergent selection of a WD40 protein that enhances grain yield in maize and rice
+
+Chen, Wenkang; Chen, Lu; Zhang, Xuan; et al. (2022). Science. 375(6587):eabg7985
+
+类型：研究论文。子方向：功能基因与性状调控。版本：正式发表。
+
+原文：https://doi.org/10.1126/science.abg7985
+
+研究对象：玉米与水稻
+
+标签：KRN2；WD40；粒数；趋同选择；基因编辑
+
+阅读提示：结合数量遗传和编辑验证，研究KRN2及水稻同源基因对粒数、产量的调控，连接趋同选择与可操作育种靶点。
+
+阅读边界：特定试验中的增产比例不能直接外推到不同品种或环境。需检查潜在多效性。
+
+书目核对：主类调整：D→G，按核心问题归类
+
+核对来源：https://api.crossref.org/works/10.1126/science.abg7985
 
 ### R0945 · 推荐 · 2022 · Genomic insights into historical improvement of heterotic groups during modern hybrid maize breeding
 
@@ -1829,26 +1867,6 @@ Sow, Mamadou Dia; Forestan, Cristian; Pont, Caroline; et al. (2025). Nature Plan
 关联更正：https://doi.org/10.1038/s41477-025-02182-8
 
 核对来源：https://api.crossref.org/works/10.1038/s41477-025-02128-0；https://europepmc.org/article/MED/41254200；https://doi.org/10.1038/s41477-025-02182-8
-
-### R0027 · 选读 · 2001 · QTL Analysis in a Complex Autopolyploid: Genetic Control of Sugar Content in Sugarcane
-
-Ming, Ray; Liu, Sin-Chieh; Moore, Paul H.; et al. (2001). Genome Research. 11(12):2075-2084
-
-类型：研究论文。子方向：性状定位与遗传群体。版本：正式发表。
-
-原文：https://doi.org/10.1101/gr.198801
-
-研究对象：甘蔗种间杂交群体
-
-标签：单剂量标记；糖分；QTL；多倍体；等位效应
-
-阅读提示：利用simplex标记在复杂多倍体甘蔗中定位糖分QTL，是理解早期多倍体性状遗传框架和剂量信息缺口的基础材料。
-
-阅读边界：simplex标记只覆盖可识别的分离子集，不能完整表示多等位剂量及上位性。
-
-书目核对：题名大小写、排版或OCR空格已规范
-
-核对来源：https://api.crossref.org/works/10.1101/gr.198801
 
 ### R0148 · 选读 · 2012 · Teosinte as a model system for population and ecological genomics
 
@@ -2032,26 +2050,6 @@ Lai, Xianjun; Yan, Lang; Lu, Yanli; et al. (2018). The Plant Journal. 93(5):843-
 
 核对来源：https://api.crossref.org/works/10.1111/tpj.13806
 
-### R0483 · 选读 · 2018 · Dysregulation of expression correlates with rare-allele burden and fitness loss in maize
-
-Kremling, Karl A. G.; Chen, Shu-Yun; Su, Mei-Hsiu; et al. (2018). Nature. 555(7697):520-523
-
-类型：研究论文。子方向：选择、适应与遗传负荷。版本：正式发表。
-
-原文：https://doi.org/10.1038/nature25966
-
-研究对象：玉米自然群体
-
-标签：多组织表达；eQTL；稀有等位；表达异常；适合度
-
-阅读提示：将多组织群体表达与稀有变异、籽粒相关适合度相联系，为功能负荷注释和优异种质筛选提供参照。
-
-阅读边界：异常表达不必然有害。关联需排除组织、环境、群体结构和测序偏倚。
-
-书目核对：题名与DOI匹配；书目信息已核对
-
-核对来源：https://api.crossref.org/works/10.1038/nature25966
-
 ### R0564 · 选读 · 2019 · The genome-wide dynamics of purging during selfing in maize
 
 Roessler, Kyria; Muyle, Aline; Diez, Concepcion M.; et al. (2019). Nature Plants. 5(9):980-990
@@ -2071,26 +2069,6 @@ Roessler, Kyria; Muyle, Aline; Diez, Concepcion M.; et al. (2019). Nature Plants
 书目核对：题名与DOI匹配；书目信息已核对
 
 核对来源：https://api.crossref.org/works/10.1038/s41477-019-0508-7
-
-### R0583 · 选读 · 2019 · Parallels between natural selection in the cold‐adapted crop‐wild relative Tripsacum dactyloides and artificial selection in temperate adapted maize
-
-Yan, Lang; Kenchanmane Raju, Sunil K.; Lai, Xianjun; et al. (2019). The Plant Journal. 99(5):965-977
-
-类型：研究论文。子方向：选择、适应与遗传负荷。版本：正式发表。
-
-原文：https://doi.org/10.1111/tpj.14376
-
-研究对象：摩擦禾（Tripsacum dactyloides）与玉米
-
-标签：耐寒；温带适应；自然选择；人工选择；平行进化
-
-阅读提示：比较耐寒近缘禾草与温带玉米的选择候选，检验自然适应和人工改良是否反复作用于相同基因。
-
-阅读边界：跨物种表达与序列质量会影响选择候选。基因集重叠需要适当背景和多重检验。
-
-书目核对：题名大小写、排版或OCR空格已规范；期刊/出处名称规范为正式登记名称
-
-核对来源：https://api.crossref.org/works/10.1111/tpj.14376
 
 ### R0606 · 选读 · 2020 · Meiotic recombination profiling of interspecific hybrid F1 tomato pollen by linked read sequencing
 
@@ -2272,26 +2250,6 @@ Yang, Ning; Wang, Yuebin; Liu, Xiangguo; et al. (2023). Science. 382(6674):eadg8
 
 核对来源：https://api.crossref.org/works/10.1126/science.adg8940
 
-### R1049 · 选读 · 2023 · De novo genome assembly and analyses of 12 founder inbred lines provide insights into maize heterosis
-
-Wang, Baobao; Hou, Mei; Shi, Junpeng; et al. (2023). Nature Genetics. 55(2):312-323
-
-类型：研究论文。子方向：杂种优势的遗传基础。版本：正式发表。
-
-原文：https://doi.org/10.1038/s41588-022-01283-w
-
-研究对象：玉米
-
-标签：结构变异；杂种优势；遗传互补；超显性；双列杂交
-
-阅读提示：利用12个骨干自交系组装与91个杂交组合，将亲本结构差异、表达关联和杂种优势相连接。主问题是杂种优势的遗传基础，组装是研究支撑。
-
-阅读边界：亲本SV数量与优势的相关性不能说明每个SV都有贡献。具体位点的超显性解释需排查连锁与遗传背景。
-
-书目核对：主类调整：A→C，按核心问题归类
-
-核对来源：https://api.crossref.org/works/10.1038/s41588-022-01283-w
-
 ### R1144 · 选读 · 2024 · A catalogue of recombination coldspots in interspecific tomato hybrids
 
 Fuentes, Roven Rommel; Nieuwenhuis, Ronald; Chouaref, Jihed; et al. (2024). PLOS Genetics. 20(7):e1011336
@@ -2312,6 +2270,48 @@ Fuentes, Roven Rommel; Nieuwenhuis, Ronald; Chouaref, Jihed; et al. (2024). PLOS
 
 核对来源：https://api.crossref.org/works/10.1371/journal.pgen.1011336
 
+### R1178 · 选读 · 2024 · Population-level exploration of alternative splicing and its unique role in controlling agronomic traits of rice
+
+Zhang, Hong; Chen, Wu; Zhu, De; et al. (2024). The Plant Cell. 36(10):4372-4387
+
+类型：研究论文。子方向：可变剪接与翻译调控。版本：正式发表。
+
+原文：https://doi.org/10.1093/plcell/koae181
+
+研究对象：水稻微核心群体
+
+标签：可变剪接；sQTL；组织特异；异构体；株高
+
+阅读提示：在群体叶片和穗中刻画剪接遗传调控，联系异构体变化与农艺性状，拓展仅用总基因表达解释性状的框架。
+
+阅读边界：sQTL、eQTL及剪接—性状关联可能共享连锁。异构体定量与功能域预测需独立检验。
+
+书目核对：期刊/出处名称规范为正式登记名称
+
+核对来源：https://api.crossref.org/works/10.1093/plcell/koae181
+
+### R1186 · 选读 · 2024 · Tagging large CNV blocks in wheat boosts digitalization of germplasm resources by ultra-low-coverage sequencing
+
+Niu, Jianxia; Wang, Wenxi; Wang, Zihao; et al. (2024). Genome Biology. 25(1):171
+
+类型：研究论文。子方向：结构变异与基因组分型。版本：正式发表。
+
+原文：https://doi.org/10.1186/s13059-024-03315-6
+
+研究对象：小麦
+
+标签：超低覆盖；CNV区块；种质数字化；分型
+
+阅读提示：通过标记较大CNV区块支持小麦超低覆盖测序下的种质鉴定与资源管理，可参考其用稳定结构单元降低检测成本的思路。
+
+阅读边界：原表缺摘要，已补充注册摘要。低成本区块识别不代表可靠检测小尺度SV或准确估计全部等位剂量，并需联读更正。
+
+书目核对：题名大小写、排版或OCR空格已规范；作者名单/顺序与正式登记不一致，按正式版更新（表中展示前三位）；检出关联更正；链接单列，不据此判断其影响程度；原表缺摘要；注释补用Crossref注册摘要
+
+关联更正：https://doi.org/10.1186/s13059-024-03442-0
+
+核对来源：https://api.crossref.org/works/10.1186/s13059-024-03315-6；https://doi.org/10.1186/s13059-024-03442-0
+
 ### R1250 · 选读 · 2025 · Scalable eQTL mapping using single-nucleus RNA-sequencing of recombined gametes from a small number of individuals
 
 Parker, Matthew T.; Amar, Samija; Campoy, José A.; et al. (2025). PLOS Biology. 23(4):e3003085
@@ -2331,26 +2331,6 @@ Parker, Matthew T.; Amar, Samija; Campoy, José A.; et al. (2025). PLOS Biology.
 书目核对：题名与DOI匹配；书目信息已核对
 
 核对来源：https://api.crossref.org/works/10.1371/journal.pbio.3003085
-
-### R1263 · 选读 · 2025 · Multispecies pangenomes reveal a pervasive influence of population size on structural variation
-
-Edwards, Scott V.; Fang, Bohao; Khost, Danielle; et al. (2025). Science. 390(6778):eadw1931
-
-类型：研究论文。子方向：选择、适应与遗传负荷。版本：正式发表。
-
-原文：https://doi.org/10.1126/science.adw1931
-
-研究对象：灌丛鸦属（Aphelocoma）
-
-标签：有效群体大小；结构变异；选择效率；CNV；泛基因组
-
-阅读提示：比较有效群体大小显著不同的近缘鸟类，利用长读长与泛基因组分析SV的选择动态，检验群体大小如何影响基因组复杂性。
-
-阅读边界：不是植物直接研究。迁移时需考虑繁殖系统、人口史与变异检测能力的差异。
-
-书目核对：期刊/出处名称规范为正式登记名称；主类调整：A→D，按核心问题归类
-
-核对来源：https://api.crossref.org/works/10.1126/science.adw1931
 
 ### R1317 · 选读 · 2025 · Genomic and genetic insights into Mendel’s pea genes
 
@@ -2658,26 +2638,6 @@ Song, Baoxing; Buckler, Edward S.; Wang, Hai; et al. (2021). Genome Research. 31
 
 核对来源：https://api.crossref.org/works/10.1101/gr.266528.120
 
-### R0869 · 推荐 · 2022 · Convergent selection of a WD40 protein that enhances grain yield in maize and rice
-
-Chen, Wenkang; Chen, Lu; Zhang, Xuan; et al. (2022). Science. 375(6587):eabg7985
-
-类型：研究论文。子方向：功能基因与性状调控。版本：正式发表。
-
-原文：https://doi.org/10.1126/science.abg7985
-
-研究对象：玉米与水稻
-
-标签：KRN2；WD40；粒数；趋同选择；基因编辑
-
-阅读提示：结合数量遗传和编辑验证，研究KRN2及水稻同源基因对粒数、产量的调控，连接趋同选择与可操作育种靶点。
-
-阅读边界：特定试验中的增产比例不能直接外推到不同品种或环境。需检查潜在多效性。
-
-书目核对：主类调整：D→G，按核心问题归类
-
-核对来源：https://api.crossref.org/works/10.1126/science.abg7985
-
 ### R0986 · 推荐 · 2022 · Open chromatin interaction maps reveal functional regulatory elements and chromatin architecture variations during wheat evolution
 
 Yuan, Jingya; Sun, Haojie; Wang, Yijin; et al. (2022). Genome Biology. 23(1):34
@@ -2897,6 +2857,26 @@ Zhu, Wangsheng; Hu, Bo; Becker, Claude; et al. (2017). Genome Biology. 18(1):157
 书目核对：题名与DOI匹配；书目信息已核对
 
 核对来源：https://api.crossref.org/works/10.1186/s13059-017-1281-4
+
+### R0483 · 选读 · 2018 · Dysregulation of expression correlates with rare-allele burden and fitness loss in maize
+
+Kremling, Karl A. G.; Chen, Shu-Yun; Su, Mei-Hsiu; et al. (2018). Nature. 555(7697):520-523
+
+类型：研究论文。子方向：选择、适应与遗传负荷。版本：正式发表。
+
+原文：https://doi.org/10.1038/nature25966
+
+研究对象：玉米自然群体
+
+标签：多组织表达；eQTL；稀有等位；表达异常；适合度
+
+阅读提示：将多组织群体表达与稀有变异、籽粒相关适合度相联系，为功能负荷注释和优异种质筛选提供参照。
+
+阅读边界：异常表达不必然有害。关联需排除组织、环境、群体结构和测序偏倚。
+
+书目核对：题名与DOI匹配；书目信息已核对
+
+核对来源：https://api.crossref.org/works/10.1038/nature25966
 
 ### R0501 · 选读 · 2018 · Stepwise cis-Regulatory Changes in ZCN8 Contribute to Maize Flowering-Time Adaptation
 
@@ -3338,25 +3318,25 @@ Wang, Dingyue; Xiao, Suxin; Shu, Jiayue; et al. (2024). Genome Biology. 25(1):32
 
 核对来源：https://api.crossref.org/works/10.1186/s13059-024-03465-7
 
-### R1178 · 选读 · 2024 · Population-level exploration of alternative splicing and its unique role in controlling agronomic traits of rice
+### R1149 · 选读 · 2024 · Chromatin Accessibility and Gene Expression Vary Between a New and Evolved Autopolyploid of Arabidopsis arenosa
 
-Zhang, Hong; Chen, Wu; Zhu, De; et al. (2024). The Plant Cell. 36(10):4372-4387
+Srikant, Thanvi; Gonzalo, Adrián; Bomblies, Kirsten (2024). Molecular Biology and Evolution. 41(10):msae213
 
-类型：研究论文。子方向：可变剪接与翻译调控。版本：正式发表。
+类型：研究论文。子方向：多倍化、亚基因组与二倍化。版本：正式发表。
 
-原文：https://doi.org/10.1093/plcell/koae181
+原文：https://doi.org/10.1093/molbev/msae213
 
-研究对象：水稻微核心群体
+研究对象：Arabidopsis arenosa
 
-标签：可变剪接；sQTL；组织特异；异构体；株高
+标签：全基因组复制；染色质可及性；表达；TE；多倍体稳定
 
-阅读提示：在群体叶片和穗中刻画剪接遗传调控，联系异构体变化与农艺性状，拓展仅用总基因表达解释性状的框架。
+阅读提示：比较二倍体、新生与演化四倍体，发现初期表达扰动和可及性变化的长期保持程度不同，适合区分即时效应与长期适应。
 
-阅读边界：sQTL、eQTL及剪接—性状关联可能共享连锁。异构体定量与功能域预测需独立检验。
+阅读边界：可及性与邻近表达并非一一对应。新生多倍体结果不宜直接代表自然稳定多倍体。
 
-书目核对：期刊/出处名称规范为正式登记名称
+书目核对：题名与DOI匹配；书目信息已核对
 
-核对来源：https://api.crossref.org/works/10.1093/plcell/koae181
+核对来源：https://api.crossref.org/works/10.1093/molbev/msae213
 
 ### R1244 · 选读 · 2024 · Genome‐wide DNase I‐hypersensitive site assay reveals distinct genomic distributions and functional features of open chromatin in autopolyploid sugarcane
 
@@ -3440,7 +3420,7 @@ Huang, Xianhui; Peng, Yabin; Hu, Xiubao; et al. (2026). Cell.
 
 ## 单细胞
 
-单细胞或单核图谱、跨物种细胞比较与空间组学。
+单细胞与单核测序、细胞图谱、跨物种细胞比较与空间组学。
 
 ### R0806 · 必读 · 2021 · A cis-regulatory atlas in maize at single-cell resolution
 
@@ -3521,6 +3501,26 @@ Marand, Alexandre P.; Jiang, Luguang; Gomez-Cano, Fabio; et al. (2025). Science.
 书目核对：题名与DOI匹配；书目信息已核对
 
 核对来源：https://api.crossref.org/works/10.1126/science.ads6601
+
+### R0407 · 选读 · 2017 · Single nucleus sequencing reveals spermatid chromosome fragmentation as a possible cause of maize haploid induction
+
+Li, Xiang; Meng, Dexuan; Chen, Shaojiang; et al. (2017). Nature Communications. 8(1):991
+
+类型：研究论文。子方向：单倍体诱导与基因组消除。版本：正式发表。
+
+原文：https://doi.org/10.1038/s41467-017-00969-8
+
+研究对象：玉米（单倍体诱导系）
+
+标签：精核；营养核；染色体碎裂；非整倍体；基因组消除
+
+阅读提示：利用花粉核、小孢子及胚乳、胚测序，提出减数分裂后染色体碎裂与母本单倍体诱导的联系，也可参考其核分离设计。
+
+阅读边界：标题明确为possible cause。不能把所有花粉核异常直接视为诱导成功或唯一机制。
+
+书目核对：题名与DOI匹配；书目信息已核对
+
+核对来源：https://api.crossref.org/works/10.1038/s41467-017-00969-8
 
 ### R1001 · 选读 · 2023 · A population of stem cells with strong regenerative potential discovered in deer antlers
 
